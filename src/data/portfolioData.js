@@ -3,7 +3,7 @@ export const personalInfo = {
   shortName: 'Prem Sai',
   title: 'Cyber Security Analyst · Ethical Hacker · VAPT Practitioner',
   tagline:
-    'Offensive security practitioner specializing in VAPT, ethical hacking, and Python scripting and automation across web applications, APIs, and networks. Experienced in reconnaissance, exploitation validation, and risk prioritization using Kali Linux, Burp Suite, Nmap, and Metasploit alongside custom Python automation. Focused on delivering reproducible proof-of-concept evidence and practical remediation guidance that help teams fix high-impact vulnerabilities fast.',
+    'Offensive security practitioner specializing in VAPT, ethical hacking, and Python scripting and automation across web apps, APIs, and networks using Kali Linux, Burp Suite, and Nmap.',
   email: 'munagalapremsai@gmail.com',
   phone: '+91 74168 88675',
   linkedin: 'https://www.linkedin.com/in/prem-sai-munagala-a0257b414/',
