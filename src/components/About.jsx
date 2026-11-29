@@ -13,7 +13,7 @@ export default function About() {
         <SectionHeading
           label="About Me"
           title="Cyber Security, VAPT & Python Security Automation"
-          subtitle="Passionate about building secure, production-ready systems that solve real-world problems."
+          subtitle="Cyber Security, Ethical Hacking, VAPT, and Python scripting and automation—turning manual reconnaissance and vulnerability validation into faster, repeatable protection for modern systems."
         />
 
         <div ref={ref} className="about__grid reveal">
