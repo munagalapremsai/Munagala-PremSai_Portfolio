@@ -5,8 +5,8 @@ import './Skills.css'
 
 const skillCategories = [
   { key: 'languages', title: 'Languages', icon: '</>' },
-  { key: 'frameworks', title: 'Frameworks & Libraries', icon: '⚡' },
   { key: 'tools', title: 'Developer Tools', icon: '🛠' },
+  { key: 'frameworks', title: 'Technologies & Frameworks', icon: '⚡' },
   { key: 'security', title: 'Security Expertise', icon: '🛡' },
 ]
 

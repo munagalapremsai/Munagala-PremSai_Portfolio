@@ -1,9 +1,9 @@
 export const personalInfo = {
   name: 'Prem Sai Munagala',
   shortName: 'Prem Sai',
-  title: 'Cyber Security Analyst & Python Developer',
+  title: 'Cyber Security Analyst · Ethical Hacker · VAPT Practitioner',
   tagline:
-    'Defending digital assets through advanced Ethical Hacking and VAPT, Systems defense, and Custom Python Security automation.',
+    'Combining offensive VAPT using Kali Linux, Burp Suite, Nmap, and Metasploit with Python Scripting and Automation to secure web apps, APIs, and networks.',
   email: 'munagalapremsai@gmail.com',
   phone: '+91 74168 88675',
   linkedin: 'https://www.linkedin.com/in/prem-sai-munagala-a0257b414/',
@@ -13,7 +13,7 @@ export const personalInfo = {
   status: '4th Year B.Tech Student · Open to Opportunities',
 }
 
-export const aboutText = `I am a Cyber Security Analyst & Python Developer skilled in Ethical Hacking, VAPT, systems defense, and threat analysis. I specialize in building custom Python automation tools to identify vulnerabilities, streamline security workflows, and proactively secure digital assets against modern threats.`
+export const aboutText = `Driven Cyber Security Analyst, Ethical Hacker, and Vulnerability Assessment and Penetration Testing (VAPT) Practitioner combining offensive testing with Python Scripting and Automation to secure web apps, APIs, and networks. Executes full-lifecycle VAPT using Kali Linux, Burp Suite, Nmap, and Metasploit to validate OWASP Top 10 flaws with CVSS v3.1 scoring, and engineers Python automation (Requests, Scapy, Subprocess, Asyncio) for reconnaissance, scanning, log analysis, and threat detection.`
 
 export const education = [
   {
@@ -106,17 +106,26 @@ export const projects = [
 ]
 
 export const skills = {
-  languages: ['Python', 'C', 'HTML5 & CSS3', 'JavaScript (ES6+)', 'Bootstrap', 'Oracle SQL'],
-  frameworks: ['Django', 'Flask', 'FastAPI', 'NumPy', 'Pandas', 'Matplotlib'],
-  tools: ['VS Code', 'PyCharm', 'Git', 'GitHub', 'Linux', 'Burp Suite'],
+  languages: [
+    'Python',
+    'Scripting and Automation',
+    'C',
+    'HTML / CSS',
+    'JavaScript',
+    'Bootstrap',
+    'Oracle (SQL)',
+  ],
+  tools: ['VS Code', 'Git', 'GitHub', 'PyCharm'],
+  frameworks: ['Kali Linux', 'Nmap', 'Burp Suite', 'OWASP ZAP'],
   security: [
-    'Penetration Testing',
-    'OWASP Top 10',
-    'Threat Modeling',
+    'VAPT',
     'Ethical Hacking',
-    'SPF/DKIM/DMARC',
+    'OWASP Top 10',
+    'API Top 10',
+    'CVSS v3.1',
+    'Metasploit',
     'Digital Forensics',
-    'Network Security',
+    'SPF/DKIM/DMARC',
   ],
 }
 

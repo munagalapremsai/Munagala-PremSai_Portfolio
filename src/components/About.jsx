@@ -62,7 +62,7 @@ export default function About() {
               </li>
               <li>
                 <span>Focus</span>
-                <strong>Python · Security · APIs</strong>
+                <strong>VAPT · Python · Automation</strong>
               </li>
             </ul>
             <div className="about__info-links">

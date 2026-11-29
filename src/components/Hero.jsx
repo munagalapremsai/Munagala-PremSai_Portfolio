@@ -45,12 +45,12 @@ export default function Hero() {
               <div className="hero__stat-divider" />
               <div className="hero__stat">
                 <span className="hero__stat-value">OWASP</span>
-                <span className="hero__stat-label">Security Focus</span>
+                <span className="hero__stat-label">VAPT &amp; CVSS v3.1</span>
               </div>
               <div className="hero__stat-divider" />
               <div className="hero__stat">
                 <span className="hero__stat-value">Python</span>
-                <span className="hero__stat-label">Full Stack Dev</span>
+                <span className="hero__stat-label">Security Automation</span>
               </div>
             </div>
           </div>
