@@ -12,7 +12,7 @@ export default function About() {
       <div className="container">
         <SectionHeading
           label="About Me"
-          title="Bridging Development & Cybersecurity"
+          title="Cyber Security, VAPT & Python Security Automation"
           subtitle="Passionate about building secure, production-ready systems that solve real-world problems."
         />
 
