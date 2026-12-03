@@ -54,7 +54,7 @@ export default function About() {
               </li>
               <li>
                 <span>Education</span>
-                <strong>B.Tech Cyber Security</strong>
+                <strong>B.E. Cyber Security</strong>
               </li>
               <li>
                 <span>Status</span>

@@ -39,8 +39,8 @@ export default function Hero() {
 
             <div className="hero__stats">
               <div className="hero__stat">
-                <span className="hero__stat-value">10.0</span>
-                <span className="hero__stat-label">SSC GPA</span>
+                <span className="hero__stat-value">2027</span>
+                <span className="hero__stat-label">Graduation Year</span>
               </div>
               <div className="hero__stat-divider" />
               <div className="hero__stat">

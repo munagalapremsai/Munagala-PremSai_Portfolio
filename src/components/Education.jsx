@@ -12,7 +12,7 @@ export default function Education() {
         <SectionHeading
           label="Education"
           title="Academic Journey"
-          subtitle="A strong foundation from school to engineering, with consistent growth in technology and security."
+          subtitle="Engineering education focused on cybersecurity, network security, and secure software development."
         />
 
         <div ref={ref} className="education__timeline reveal">
@@ -29,7 +29,9 @@ export default function Education() {
                     {item.highlight && (
                       <span className="education__badge">{item.highlight}</span>
                     )}
-                    <span className="education__score">{item.score}</span>
+                    {item.score && (
+                      <span className="education__score">{item.score}</span>
+                    )}
                   </div>
                 </div>
                 <p className="education__institution">{item.institution}</p>

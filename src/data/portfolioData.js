@@ -6,57 +6,37 @@ export const personalInfo = {
     'Offensive security practitioner specializing in VAPT, ethical hacking, and Python scripting and automation across web apps, APIs, and networks using Kali Linux, Burp Suite, and Nmap.',
   email: 'munagalapremsai@gmail.com',
   phone: '+91 74168 88675',
-  linkedin: 'https://www.linkedin.com/in/prem-sai-munagala-a0257b414/',
+  linkedin: 'https://www.linkedin.com/in/prem-sai-munagala/',
   github: 'https://github.com/munagalapremsai',
   location: 'Vadodara, Gujarat, India',
   resumeUrl: '/Prem_Sai_Munagala_Resume.pdf',
-  status: '4th Year B.Tech Student · Open to Opportunities',
+  status: '4th Year B.E. Student · Open to Opportunities',
 }
 
 export const aboutText = `Driven Cyber Security Analyst, Ethical Hacker, and Vulnerability Assessment and Penetration Testing (VAPT) Practitioner combining offensive testing with Python Scripting and Automation to secure web apps, APIs, and networks. Executes full-lifecycle VAPT using Kali Linux, Burp Suite, Nmap, and Metasploit to validate OWASP Top 10 flaws with CVSS v3.1 scoring, and engineers Python automation (Requests, Scapy, Subprocess, Asyncio) for reconnaissance, scanning, log analysis, and threat detection.`
 
 export const education = [
   {
-    degree: 'B.Tech — Computer Science & Engineering (Cyber Security)',
+    degree: 'B.E. — Computer Science & Engineering (Cyber Security)',
     institution: 'Parul Institute of Engineering and Technology',
     location: 'Vadodara, Gujarat',
     period: 'July 2023 – June 2027',
-    score: 'CGPA: 6.72 / 10.0',
     highlight: 'Currently in 4th Year',
     description:
       'Focused engineering curriculum covering advanced cybersecurity methodologies, cryptography, network security, web application security, and secure software development.',
-  },
-  {
-    degree: 'Intermediate (12th Standard)',
-    institution: 'SR Junior College, Pidthapolur',
-    location: 'Nellore, Andhra Pradesh',
-    period: '2019 – 2021',
-    score: 'Score: 66.6% (666 / 1000)',
-    highlight: null,
-    description: 'Higher Secondary Education in the MPC stream (Mathematics, Physics, Chemistry).',
-  },
-  {
-    degree: 'SSC (10th Standard)',
-    institution: 'SRI VBR EM High School, Dhanalakshmi Puram',
-    location: 'Andhra Pradesh',
-    period: '2018 – 2019',
-    score: 'GPA: 10.0 / 10.0',
-    highlight: 'Perfect Score',
-    description: 'Secondary School Certificate with perfect grades across all subjects.',
   },
 ]
 
 export const experience = [
   {
-    role: 'Ethical Hacking & Penetration Testing Intern',
-    company: 'Parul Institute of Engineering and Technology',
+    role: 'Cyber Security Internship',
+    company: 'Redynox',
     location: 'Vadodara, Gujarat',
-    period: 'January 2026 – March 2026',
+    period: 'March 2026 – April 2026',
     points: [
-      'Conducted comprehensive web application penetration testing, identifying critical OWASP Top 10 vulnerabilities (including SQLi and XSS) and defining mitigation roadmaps.',
-      'Designed threat models and orchestrated architectural security reviews for multi-tier microservices to prevent privilege escalation.',
-      'Engineered secure full-stack web applications utilizing Python, NumPy, Pandas, and Oracle SQL following strict MVC design patterns.',
-      'Built and integrated robust RESTful APIs, securing them against common API vulnerabilities (broken authorization, rate limits).',
+      'Cyber Security: Hardened web apps, APIs, networks, and identity workflows via manual VAPT, OWASP Top 10 exploit verification, and Python-automated threat-intel enrichment, ranking exposures with CVSS, EPSS, and CISA KEV to drive fast remediation, OS hardening, and verified patch closure.',
+      'Offensive VAPT & Ethical Hacking: Executed end-to-end web, API, and network penetration testing across OWASP Top 10 and API Top 10 surfaces using Kali Linux, Burp Suite, Nmap, and Metasploit, validating exploitability via reproducible PoC chains and prioritizing fixes with CVSS, EPSS, and CISA KEV risk context.',
+      'Python Scripting & Security Automation: Built modular Python and Bash tooling (Requests, Scapy, Subprocess, Asyncio) to automate reconnaissance, threat-intel enrichment, log analysis, and real-time alerting, eliminating manual triage bottlenecks and accelerating mean time to detect.',
     ],
   },
 ]
@@ -65,43 +45,17 @@ export const projects = [
   {
     title: 'Email Security Gateway with Threat Intelligence & Digital Forensics',
     subtitle: 'Enterprise-Grade Email Threat Detection System',
-    tags: ['Python', 'Flask', 'Chrome Extension', 'VirusTotal API', 'SQLite', 'REST API'],
+    tags: ['Python', 'JavaScript', 'VirusTotal', 'SQLite', 'FastAPI', 'OpenCV'],
     description:
-      'Architected an Enterprise Email Security Gateway to overcome limitations of traditional rule-based spam filters against zero-day phishing and Business Email Compromise attacks.',
+      'Engineered an autonomous email security gateway that detects phishing, BEC, optical quishing, and malware by combining real-time threat intelligence with digital forensics.',
     highlights: [
-      'Built a custom Chrome extension for endpoint data acquisition from webmail interfaces, securely transmitting message metrics via API.',
-      'Developed a multi-layered Python & Flask backend parsing headers to validate SPF, DKIM, and DMARC protocols.',
-      'Isolated Indicators of Compromise (domains, URLs, attachment hashes) and cross-referenced against global threat feeds via VirusTotal V3 API.',
-      'Implemented a modular Risk-Scoring Algorithm automating Safe, Suspicious, or Malicious verdicts.',
-      'Designed a Forensics-by-Design framework with asynchronous SQLite repository for immutable Chain of Custody logging.',
+      'Parsed MIME/RFC-5322 emails and payloads through a sub-200ms local Quick Scan and a full Deep Scan pipeline.',
+      'Verified SPF, DKIM, and DMARC, decoded QR codes with OpenCV, and detected IDN homoglyph domains and phishing intent.',
+      'Extracted and enriched IOCs through VirusTotal v3, AbuseIPDB, and a local SQLite cache.',
+      'Built a confidence-weighted 0-100 risk scorer, actionable verdicts, encrypted forensic logs, and a SOC dashboard.',
+      'Secured evidence with AES-128 Fernet, added PDF reporting and a Chrome Manifest V3 extension, and validated the system with 128 automated tests.',
     ],
     featured: true,
-  },
-  {
-    title: 'Automated Vulnerability Scanner & Reconnaissance Tool',
-    subtitle: 'Python-based Host Port Scanner & CVE Mapper',
-    tags: ['Python', 'Socket API', 'Vulnerability Databases', 'JSON', 'Multi-threading'],
-    description:
-      'Developed a lightweight Python tool designed to automate host discovery, scan ports for running services, and query external vulnerability databases to map service versions to known CVEs.',
-    highlights: [
-      'Implemented a multi-threaded TCP connect scanner capable of scanning 1000+ ports in under 15 seconds.',
-      'Parsed service banners to identify server versions (e.g., Apache, SSH) and automated REST requests to fetch CVE lists.',
-      'Generated clean, audit-ready reports detailing discovered vulnerabilities categorized by CVSS severity.',
-    ],
-    featured: false,
-  },
-  {
-    title: 'Secure JWT-Based API Gateway with Rate Limiting',
-    subtitle: 'Defensive API Shield & Access Controller',
-    tags: ['Python', 'FastAPI', 'Redis', 'JWT', 'Docker'],
-    description:
-      'Engineered a secure API Gateway that acts as a reverse proxy, handling authentication, routing, and defense mechanisms for microservices.',
-    highlights: [
-      'Designed stateless user authentication utilizing signed JSON Web Tokens (JWT) with secure key rotation.',
-      'Built a Redis-backed sliding-window rate limiter to defend endpoints from brute-force attacks and DDoS attempts.',
-      'Structured request validation filters to clean inputs, effectively blocking SQL injection and cross-site scripting patterns before reaching backend services.',
-    ],
-    featured: false,
   },
 ]
 
@@ -118,14 +72,15 @@ export const skills = {
   tools: ['VS Code', 'Git', 'GitHub', 'PyCharm'],
   frameworks: ['Kali Linux', 'Nmap', 'Burp Suite', 'OWASP ZAP'],
   security: [
+    'Cyber Security',
     'VAPT',
     'Ethical Hacking',
+    'Web & API Pentesting',
+    'Network Security',
     'OWASP Top 10',
     'API Top 10',
-    'CVSS v3.1',
-    'Metasploit',
-    'Digital Forensics',
-    'SPF/DKIM/DMARC',
+    'Scripting & Automation',
+    'Vulnerability Assessment',
   ],
 }
 
