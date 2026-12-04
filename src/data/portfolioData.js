@@ -1,9 +1,9 @@
 export const personalInfo = {
   name: 'Prem Sai Munagala',
   shortName: 'Prem Sai',
-  title: 'Cyber Security Analyst · Ethical Hacker · VAPT Practitioner',
+  title: 'Cyber Security Analyst · Ethical Hacker · VAPT',
   tagline:
-    'Offensive security practitioner specializing in VAPT, ethical hacking, and Python scripting and automation across web apps, APIs, and networks using Kali Linux, Burp Suite, and Nmap.',
+    'Offensive security specializing in VAPT, ethical hacking, and Python scripting and automation across web apps, APIs, and networks using Kali Linux, Burp Suite, and Nmap.',
   email: 'munagalapremsai@gmail.com',
   phone: '+91 74168 88675',
   linkedin: 'https://www.linkedin.com/in/prem-sai-munagala/',
@@ -13,7 +13,7 @@ export const personalInfo = {
   status: '4th Year B.E. Student · Open to Opportunities',
 }
 
-export const aboutText = `Driven Cyber Security Analyst, Ethical Hacker, and Vulnerability Assessment and Penetration Testing (VAPT) Practitioner combining offensive testing with Python Scripting and Automation to secure web apps, APIs, and networks. Executes full-lifecycle VAPT using Kali Linux, Burp Suite, Nmap, and Metasploit to validate OWASP Top 10 flaws with CVSS v3.1 scoring, and engineers Python automation (Requests, Scapy, Subprocess, Asyncio) for reconnaissance, scanning, log analysis, and threat detection.`
+export const aboutText = `Driven Cyber Security Analyst, Ethical Hacker, and Vulnerability Assessment and Penetration Testing (VAPT) Practitioner combining offensive testing with Python Scripting and Automation to secure web apps, APIs, and networks. Executes full lifecycle VAPT using Kali Linux, Burp Suite, Nmap, and Metasploit to validate OWASP Top 10 flaws with CVSS v3.1 scoring. Engineers Python Scripting and Automation (Requests, Scapy, Subprocess, Asyncio) for reconnaissance, scanning, log analysis, and threat detection. reports actively exploits real-world defensive controls.`
 
 export const education = [
   {
