@@ -29,13 +29,13 @@ export const education = [
 
 export const experience = [
   {
-    role: 'Cyber Security Internship',
-    company: 'Redynox',
+    role: 'Ethical Hacking & VAPT Intern',
+    company: 'Parul Institute of Engineering & Technology',
     location: 'Vadodara, Gujarat',
-    period: 'March 2026 – April 2026',
+    period: 'Aug 2026 – Dec 2026',
     points: [
       'Cyber Security: Hardened web apps, APIs, networks, and identity workflows via manual VAPT, OWASP Top 10 exploit verification, and Python-automated threat-intel enrichment, ranking exposures with CVSS, EPSS, and CISA KEV to drive fast remediation, OS hardening, and verified patch closure.',
-      'Offensive VAPT & Ethical Hacking: Executed end-to-end web, API, and network penetration testing across OWASP Top 10 and API Top 10 surfaces using Kali Linux, Burp Suite, Nmap, and Metasploit, validating exploitability via reproducible PoC chains and prioritizing fixes with CVSS, EPSS, and CISA KEV risk context.',
+      'Offensive VAPT & Ethical Hacking: Executed end-to-end web, API, and network penetration testing across OWASP Top 10 and API Top 10 surfaces using Kali Linux, Burp Suite, Nmap, and Metasploit, validating exploitability via reproducible PoC chains and prioritizing fixes with CVSS, EPSS.',
       'Python Scripting & Security Automation: Built modular Python and Bash tooling (Requests, Scapy, Subprocess, Asyncio) to automate reconnaissance, threat-intel enrichment, log analysis, and real-time alerting, eliminating manual triage bottlenecks and accelerating mean time to detect.',
     ],
   },
