@@ -34,9 +34,9 @@ export const experience = [
     location: 'Vadodara, Gujarat',
     period: 'Aug 2026 – Dec 2026',
     points: [
-      'Cyber Security: Hardened web apps, APIs, networks, and identity workflows via manual VAPT, OWASP Top 10 exploit verification, and Python-automated threat-intel enrichment, ranking exposures with CVSS, EPSS, and CISA KEV to drive fast remediation, OS hardening, and verified patch closure.',
-      'Offensive VAPT & Ethical Hacking: Executed end-to-end web, API, and network penetration testing across OWASP Top 10 and API Top 10 surfaces using Kali Linux, Burp Suite, Nmap, and Metasploit, validating exploitability via reproducible PoC chains and prioritizing fixes with CVSS, EPSS.',
-      'Python Scripting & Security Automation: Built modular Python and Bash tooling (Requests, Scapy, Subprocess, Asyncio) to automate reconnaissance, threat-intel enrichment, log analysis, and real-time alerting, eliminating manual triage bottlenecks and accelerating mean time to detect.',
+      'Cyber Security Hardened web apps, APIs, networks, and identity workflows via manual VAPT, OWASP Top 10 exploit verification, and Python-automated threat-intel enrichment, ranking exposures with CVSS, EPSS, and CISA KEV to drive fast remediation, OS hardening, and verified patch closure.',
+      'Offensive VAPT & Ethical Hacking Executed end-to-end web, API, and network penetration testing across OWASP Top 10 and API Top 10 surfaces using Kali Linux, Burp Suite, Nmap, and Metasploit, validating exploitability via reproducible PoC chains and prioritizing fixes with CVSS, EPSS',
+      'Python Scripting & Security Automation Built Modular Python and Bash tooling (Requests, Scapy, Subprocess, Asyncio) to automate reconnaissance, threat-intel enrichment, log analysis, and real-time alerting, eliminating manual triage bottlenecks and accelerating mean time to detect.',
     ],
   },
 ]
@@ -70,7 +70,7 @@ export const skills = {
     'Oracle (SQL)',
   ],
   tools: ['VS Code', 'Git', 'GitHub', 'PyCharm'],
-  frameworks: ['Kali Linux', 'Nmap', 'Burp Suite', 'OWASP ZAP'],
+  frameworks: ['Kali Linux', 'Nmap', 'Burp Suite', 'OWASP ZAP', 'Fast API'],
   security: [
     'Cyber Security',
     'VAPT',
